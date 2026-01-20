@@ -1,0 +1,69 @@
+# Sample Resume - John Doe
+
+## Contact Information
+Email: john.doe@email.com
+Phone: (555) 123-4567
+LinkedIn: linkedin.com/in/johndoe
+Location: San Francisco, CA
+
+## Professional Summary
+Experienced software engineer with 5+ years of expertise in full-stack development, cloud technologies, and agile methodologies. Proven track record of delivering scalable solutions and leading development teams. Passionate about creating innovative software that solves real-world problems.
+
+## Skills
+- Programming Languages: Python, JavaScript, Java, SQL
+- Web Technologies: React, Node.js, Express, HTML5, CSS3
+- Cloud Platforms: AWS, Docker, Kubernetes
+- Databases: PostgreSQL, MongoDB, Redis
+- Tools: Git, Jenkins, Jira, Slack
+- Soft Skills: Leadership, Communication, Problem Solving, Team Collaboration
+
+## Professional Experience
+
+### Senior Software Engineer | TechCorp Inc. | San Francisco, CA | June 2021 - Present
+- Led development of microservices architecture serving 1M+ users, improving system performance by 40%
+- Designed and implemented RESTful APIs using Node.js and Express, reducing response time by 60%
+- Mentored junior developers and conducted code reviews, improving team productivity by 25%
+- Collaborated with cross-functional teams to deliver features on time within agile sprint cycles
+- Implemented CI/CD pipelines using Jenkins and Docker, reducing deployment time from 2 hours to 15 minutes
+
+### Software Engineer | StartupXYZ | San Francisco, CA | January 2019 - May 2021
+- Developed full-stack web applications using React and Python/Django
+- Built and maintained scalable backend services handling 100K+ daily requests
+- Optimized database queries resulting in 50% improvement in application speed
+- Participated in agile development processes and contributed to sprint planning
+- Implemented automated testing suites achieving 85% code coverage
+
+### Junior Developer | WebSolutions Ltd. | Remote | June 2017 - December 2018
+- Assisted in development of client websites using HTML, CSS, and JavaScript
+- Learned and applied best practices in web development and version control
+- Collaborated with senior developers on various projects
+- Contributed to bug fixes and feature implementations
+
+## Education
+
+### Bachelor of Science in Computer Science
+University of California, Berkeley | Berkeley, CA | 2013 - 2017
+- GPA: 3.7/4.0
+- Relevant Coursework: Data Structures, Algorithms, Software Engineering, Database Systems
+- Activities: Computer Science Club, Hackathon participant
+
+## Projects
+
+### E-Commerce Platform | Personal Project | 2020
+- Built a full-stack e-commerce platform using React, Node.js, and MongoDB
+- Implemented user authentication, payment processing, and order management
+- Deployed on AWS with scalable architecture handling 10K+ concurrent users
+
+### Task Management App | Open Source | 2019
+- Developed a collaborative task management application using Python and Flask
+- Integrated real-time notifications and team collaboration features
+- Published on GitHub with 500+ stars and contributions from the community
+
+## Certifications
+- AWS Certified Solutions Architect | Amazon Web Services | 2022
+- Scrum Master Certification | Scrum Alliance | 2021
+- Google Cloud Professional Developer | Google Cloud | 2020
+
+## Languages
+- English: Native
+- Spanish: Conversational

@@ -1,0 +1,180 @@
+# Company-Specific Interview Preparation
+
+## FAANG Companies (Facebook/Meta, Amazon, Apple, Netflix, Google)
+
+### Amazon Leadership Principles
+Amazon's 16 leadership principles are crucial for interviews:
+
+1. **Customer Obsession**: Leaders start with the customer and work backwards
+2. **Ownership**: Leaders are owners. They think long term and don't sacrifice long-term value for short-term results
+3. **Invent and Simplify**: Leaders expect and require innovation and invention from their teams
+4. **Are Right, A Lot**: Leaders are right a lot. They have strong judgment and good instincts
+5. **Learn and Be Curious**: Leaders are never done learning and always seek to improve themselves
+6. **Hire and Develop the Best**: Leaders raise the performance bar with every hire and promotion
+7. **Insist on the Highest Standards**: Leaders have relentlessly high standards
+8. **Think Big**: Thinking small is a self-fulfilling prophecy
+9. **Bias for Action**: Speed matters in business
+10. **Frugality**: Accomplish more with less
+11. **Earn Trust**: Leaders listen attentively, speak candidly, and treat others respectfully
+12. **Dive Deep**: Leaders operate at all levels, stay connected to the details, audit frequently
+13. **Have Backbone; Disagree and Commit**: Leaders are obligated to respectfully challenge decisions when they disagree
+14. **Deliver Results**: Leaders focus on the key inputs for their business and deliver them with the right quality
+15. **Strive to be Earth’s Best Employer**: Leaders work every day to create a safer, more productive, higher performing
+16. **Success and Scale Bring Broad Responsibility**: We started in a garage, but we're not there anymore
+
+**Interview Strategy:**
+- Prepare 2-3 examples for each principle
+- Use STAR method with metrics
+- Show how you've lived these principles
+
+### Google Interview Process
+**Stages:**
+1. **Phone Screen**: 45-minute technical interview
+2. **On-site Interviews**: 4-6 interviews, 45 minutes each
+3. **Team Matching**: Discussion with potential team members
+
+**Focus Areas:**
+- **Coding**: Data structures, algorithms, system design
+- **Leadership**: Google's leadership principles
+- **Googleyness**: Cultural fit, intellectual humility
+- **Problem Solving**: Analytical thinking, creativity
+
+**Key Questions:**
+- "Tell me about a time you solved an ambiguous problem"
+- "How do you approach learning new technologies?"
+- "Describe a time you influenced without authority"
+
+### Microsoft Interview Process
+**Growth Mindset Focus:**
+- **Collaboration**: How you work with others
+- **Drive**: Motivation and initiative
+- **Growth Potential**: Learning and adaptability
+
+**Technical Excellence:**
+- **Coding**: Problem-solving, algorithms
+- **System Design**: Scalability, reliability
+- **Product Sense**: User-focused thinking
+
+**Behavioral Questions:**
+- "Tell me about a time you had to learn something quickly"
+- "Describe a situation where you had to collaborate across teams"
+- "How do you handle conflicting priorities?"
+
+## Startup vs. Enterprise Interviews
+
+### Startup Interviews
+**Focus Areas:**
+- **Culture Fit**: Passion, flexibility, wearing multiple hats
+- **Problem Solving**: Creative solutions with limited resources
+- **Growth Potential**: Ability to learn and adapt quickly
+- **Initiative**: Self-motivation and ownership
+
+**Common Questions:**
+- "Why do you want to work at a startup?"
+- "How do you handle ambiguity?"
+- "Tell me about a time you built something from scratch"
+- "How do you prioritize when everything is important?"
+
+### Enterprise Interviews
+**Focus Areas:**
+- **Process Orientation**: Following established procedures
+- **Collaboration**: Working within large teams
+- **Stability**: Reliability and consistency
+- **Specialization**: Deep expertise in specific areas
+
+**Common Questions:**
+- "Tell me about your experience with [specific technology/process]"
+- "How do you ensure quality in your work?"
+- "Describe your experience working in large teams"
+- "How do you handle organizational change?"
+
+## Industry-Specific Preparation
+
+### Technology Sector
+**Key Skills:**
+- Technical proficiency in relevant tools/languages
+- Problem-solving and analytical thinking
+- Continuous learning and adaptability
+- Communication and collaboration
+
+**Hot Topics:**
+- Cloud computing (AWS, Azure, GCP)
+- AI/ML and data science
+- Cybersecurity and privacy
+- DevOps and CI/CD
+- Mobile development trends
+
+### Finance Sector
+**Key Skills:**
+- Analytical and quantitative skills
+- Attention to detail and accuracy
+- Communication and presentation
+- Business acumen and market knowledge
+
+**Common Questions:**
+- "Walk me through a complex financial model you built"
+- "How do you ensure accuracy in your work?"
+- "Tell me about a time you identified a financial risk"
+- "How do you stay current with industry regulations?"
+
+### Healthcare Sector
+**Key Skills:**
+- Regulatory knowledge (HIPAA, FDA)
+- Empathy and patient-centered focus
+- Data privacy and security awareness
+- Interdisciplinary collaboration
+
+**Common Questions:**
+- "How do you handle sensitive patient information?"
+- "Tell me about your experience with regulatory compliance"
+- "How do you communicate complex medical information?"
+- "Describe a time you worked with a difficult stakeholder"
+
+## Remote Work Interview Tips
+
+### Technical Setup
+- **Stable Internet**: Test connection thoroughly
+- **Backup Plan**: Mobile hotspot as backup
+- **Professional Background**: Clean, well-lit space
+- **Equipment**: Quality microphone, webcam, and headphones
+
+### Communication Strategies
+- **Clear Communication**: Be concise and articulate
+- **Active Listening**: Show engagement through verbal acknowledgments
+- **Body Language**: Maintain eye contact with camera
+- **Follow-up**: Send thank-you notes and additional materials
+
+### Common Remote Questions
+- "How do you stay productive working remotely?"
+- "Tell me about your experience with remote collaboration tools"
+- "How do you maintain work-life boundaries?"
+- "How do you build relationships with remote team members?"
+
+## Negotiation Strategies
+
+### Salary Negotiation
+**Preparation:**
+- Research market rates (Glassdoor, Levels.fyi, Payscale)
+- Calculate total compensation (salary, bonus, equity, benefits)
+- Know your worth and have a range in mind
+- Practice your pitch
+
+**Approach:**
+- Let them give the first number when possible
+- Focus on total compensation, not just salary
+- Be prepared to walk away if necessary
+- Get everything in writing
+
+### Benefits Negotiation
+**Key Areas:**
+- **Health Insurance**: Coverage levels, premiums
+- **Retirement Plans**: 401(k) matching, vesting schedules
+- **Professional Development**: Conference budgets, training allowances
+- **Work-Life Balance**: PTO, flexible hours, remote work options
+- **Equity**: For startups, understand dilution and valuation
+
+**Strategy:**
+- Prioritize what matters most to you
+- Don't negotiate benefits in isolation
+- Consider the full package value
+- Be flexible and creative in solutions

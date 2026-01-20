@@ -1,0 +1,201 @@
+# Technical Interview Questions & Answers
+
+## System Design & Architecture
+
+### How would you design a URL shortening service like bit.ly?
+**Key Considerations:**
+- Scale: Millions of URLs, high read/write ratio
+- Performance: Fast lookups, minimal latency
+- Reliability: High availability, data persistence
+- Security: Prevent abuse, ensure privacy
+
+**Solution Approach:**
+1. **Requirements Analysis**: Handle billions of URLs, 100:1 read/write ratio, 99.9% uptime
+2. **Database Design**: Use NoSQL for scalability, hash URLs to unique keys
+3. **Hashing Strategy**: Base62 encoding for short URLs, handle collisions
+4. **Caching**: Redis for frequently accessed URLs
+5. **Scalability**: Load balancers, database sharding, CDN for static content
+6. **Monitoring**: Track performance metrics, implement rate limiting
+
+**Follow-up Questions:**
+- How to handle custom URLs?
+- What about analytics and click tracking?
+- How to ensure URL uniqueness?
+
+### Design a notification system for a large-scale application
+**System Requirements:**
+- Multiple notification channels (email, SMS, push)
+- High volume: Millions of notifications daily
+- Real-time delivery requirements
+- Failure handling and retries
+
+**Architecture Components:**
+1. **Message Queue**: Decouple producers from consumers (RabbitMQ/Kafka)
+2. **Worker Services**: Dedicated services for each channel type
+3. **Template Engine**: Dynamic content generation
+4. **Rate Limiting**: Prevent spam and respect provider limits
+5. **Retry Logic**: Exponential backoff for failed deliveries
+6. **Analytics**: Track delivery rates, user engagement
+
+**Scalability Considerations:**
+- Horizontal scaling of worker services
+- Database optimization for user preferences
+- CDN for email templates and assets
+- Geographic distribution for global reach
+
+## Data Structures & Algorithms
+
+### Explain the difference between ArrayList and LinkedList
+**ArrayList:**
+- **Pros**: Fast random access O(1), cache-friendly
+- **Cons**: Expensive insertions/deletions O(n), fixed size
+- **Use Case**: Read-heavy operations, known size
+
+**LinkedList:**
+- **Pros**: Fast insertions/deletions O(1), dynamic size
+- **Cons**: Slow random access O(n), more memory overhead
+- **Use Case**: Write-heavy operations, frequent modifications
+
+**Trade-offs:**
+- Memory: LinkedList uses more memory (pointers)
+- Performance: Depends on access patterns
+- Iteration: ArrayList faster for sequential access
+
+### How does a HashMap work internally?
+**Core Concepts:**
+- **Hash Function**: Converts key to array index
+- **Buckets**: Array of linked lists (Java 7) or trees (Java 8+)
+- **Load Factor**: Threshold for resizing (default 0.75)
+- **Collision Resolution**: Separate chaining or open addressing
+
+**Operations:**
+- **Put**: Hash key → find bucket → add/update entry
+- **Get**: Hash key → find bucket → search linked list/tree
+- **Resize**: When load factor exceeded, create larger array and rehash
+
+**Performance Characteristics:**
+- Average O(1) for put/get operations
+- Worst case O(n) with poor hash function
+- Memory overhead for unused capacity
+
+## Database & SQL
+
+### How would you optimize a slow SQL query?
+**Systematic Approach:**
+1. **EXPLAIN Plan Analysis**: Identify bottlenecks
+2. **Index Optimization**: Add missing indexes, remove unused ones
+3. **Query Rewriting**: Use more efficient joins, subqueries
+4. **Schema Optimization**: Denormalization where appropriate
+5. **Configuration Tuning**: Memory, cache, connection pooling
+
+**Common Issues & Solutions:**
+- **Missing Indexes**: Add on WHERE/HAVING columns
+- **Table Scans**: Replace with index seeks
+- **Inefficient Joins**: Use appropriate join types
+- **Subquery Performance**: Convert to joins where possible
+- **Data Types**: Use appropriate sizes, avoid conversions
+
+### Explain database normalization and when to denormalize
+**Normalization Levels:**
+- **1NF**: Atomic values, no repeating groups
+- **2NF**: No partial dependencies
+- **3NF**: No transitive dependencies
+- **BCNF**: Every determinant is a candidate key
+
+**Benefits:**
+- Eliminates data redundancy
+- Improves data integrity
+- Simplifies updates and maintenance
+
+**Denormalization Scenarios:**
+- Read-heavy workloads with complex joins
+- Real-time analytics requiring fast queries
+- Data warehouses and reporting systems
+- When normalization impacts performance significantly
+
+**Trade-offs:**
+- Storage vs. Performance
+- Update complexity vs. Query speed
+- Data consistency vs. Speed
+
+## Programming Concepts
+
+### Explain the difference between concurrency and parallelism
+**Concurrency:**
+- Multiple tasks making progress simultaneously
+- Can be achieved on single-core systems
+- About managing multiple tasks, not necessarily executing them at once
+- Example: Single-threaded event loop handling multiple I/O operations
+
+**Parallelism:**
+- Multiple tasks executing literally at the same time
+- Requires multiple cores/processors
+- About utilizing hardware resources for simultaneous execution
+- Example: Multi-threaded application running on multi-core CPU
+
+**Key Distinctions:**
+- Concurrency is about structure, parallelism is about execution
+- Concurrent programs can run on parallel hardware for better performance
+- Parallel programs are inherently concurrent
+
+### How do you handle memory leaks in your applications?
+**Prevention Strategies:**
+1. **Reference Management**: Understand object lifecycles
+2. **Resource Cleanup**: Use try-with-resources, finally blocks
+3. **Weak References**: For caches and listeners
+4. **Memory Profiling**: Regular monitoring and analysis
+
+**Common Causes:**
+- **Static Collections**: Holding references indefinitely
+- **Event Listeners**: Not removing when objects are destroyed
+- **ThreadLocal Variables**: Not cleaning up thread-specific data
+- **Circular References**: In languages without garbage collection
+
+**Detection Tools:**
+- **Java**: VisualVM, JProfiler, YourKit
+- **JavaScript**: Chrome DevTools, Memory tab
+- **Python**: memory_profiler, tracemalloc
+- **C++**: Valgrind, AddressSanitizer
+
+**Best Practices:**
+- Code reviews focusing on resource management
+- Automated tests for memory usage
+- Regular profiling in staging environments
+- Monitoring memory usage in production
+
+## Cloud & DevOps
+
+### How do you approach designing for high availability?
+**HA Principles:**
+1. **Redundancy**: Multiple instances, data replication
+2. **Load Balancing**: Distribute traffic across healthy instances
+3. **Health Checks**: Automated monitoring and failover
+4. **Circuit Breakers**: Prevent cascade failures
+5. **Graceful Degradation**: Maintain partial functionality
+
+**Implementation Strategies:**
+- **Multi-AZ Deployment**: Geographic redundancy
+- **Auto Scaling**: Dynamic resource allocation
+- **Database Replication**: Master-slave, multi-master setups
+- **CDN Integration**: Reduce latency, provide failover
+- **Chaos Engineering**: Test failure scenarios
+
+### Explain CI/CD and its benefits
+**CI/CD Components:**
+- **Continuous Integration**: Frequent code integration and testing
+- **Continuous Delivery**: Automated deployment to staging
+- **Continuous Deployment**: Automatic production releases
+
+**Key Benefits:**
+1. **Faster Releases**: Reduce time-to-market
+2. **Higher Quality**: Automated testing catches issues early
+3. **Reduced Risk**: Smaller, frequent changes are easier to troubleshoot
+4. **Better Collaboration**: Developers focus on features, not deployment
+5. **Reliability**: Automated processes reduce human error
+
+**Essential Practices:**
+- Automated testing (unit, integration, e2e)
+- Infrastructure as Code
+- Feature flags for gradual rollouts
+- Rollback strategies for failed deployments
+- Monitoring and alerting for production issues

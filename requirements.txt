@@ -1,0 +1,25 @@
+langchain
+langchain-community
+langchain-openai
+faiss-cpu
+sentence-transformers
+openai
+python-dotenv
+streamlit
+pandas
+numpy
+scikit-learn
+transformers
+torch
+fastapi
+uvicorn
+pydantic
+chromadb
+tiktoken
+# Resume parsing dependencies (optional)
+PyPDF2
+python-docx
+# pdfplumber  # Install separately if needed for better PDF parsing
+# spacy  # Install separately if needed for advanced NLP
+# nltk  # Install separately if needed for text processing
+# docx2txt  # Install separately if needed for DOCX parsing
