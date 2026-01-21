@@ -18,6 +18,41 @@ An intelligent interview assistant powered by Retrieval-Augmented Generation (RA
 - � **Resume Analysis**: AI-powered resume parsing and interview optimization
 - �💬 **Interactive Practice**: Command-line and web interfaces for different preferences
 
+## 🏗️ System Architecture
+
+The RAG Interview Coach uses a Retrieval-Augmented Generation (RAG) architecture to provide intelligent interview assistance:
+
+```mermaid
+graph TB
+    A[User Input<br/>Interview Question] --> B[Data Ingestion<br/>Document Processing]
+    B --> C[Vector Store<br/>FAISS/ChromaDB]
+    A --> D[Retrieval<br/>Semantic Search]
+    D --> C
+    C --> E[Context Retrieval<br/>Relevant Chunks]
+    E --> F[Prompt Engineering<br/>Context + Question]
+    F --> G[LLM Generation<br/>OpenRouter API]
+    G --> H[Response Generation<br/>Personalized Answer]
+    H --> I[User Interface<br/>Streamlit/Web CLI]
+    
+    J[Resume Upload] --> K[Resume Parser<br/>PDF/DOCX/TXT]
+    K --> L[Skills Extraction<br/>Experience Analysis]
+    L --> M[Personalized Questions<br/>Resume-Based Coaching]
+    M --> D
+    
+    style A fill:#e1f5fe
+    style H fill:#c8e6c9
+    style I fill:#fff3e0
+```
+
+### Architecture Components:
+
+- **Data Ingestion**: Processes interview guides, question banks, and resume data into searchable chunks
+- **Vector Store**: FAISS/ChromaDB for efficient semantic similarity search
+- **Retrieval System**: Finds most relevant context using sentence transformers
+- **Generation Engine**: Uses OpenRouter API with context-augmented prompts
+- **User Interfaces**: Streamlit web app and command-line interface
+- **Resume Parser**: Extracts skills and experience for personalized coaching
+
 ## 🚀 Quick Start (5 Minutes)
 
 ### Step 1: Prerequisites
