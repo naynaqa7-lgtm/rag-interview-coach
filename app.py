@@ -22,42 +22,218 @@ st.set_page_config(
     initial_sidebar_state="expanded"
 )
 
-# Custom CSS for better styling
+# Custom CSS for professional styling
 st.markdown("""
 <style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+    
+    * {
+        font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    }
+    
     .main-header {
-        font-size: 2.5rem;
-        font-weight: bold;
-        color: #1f77b4;
+        font-size: 3rem;
+        font-weight: 700;
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        background-clip: text;
         text-align: center;
         margin-bottom: 2rem;
+        padding: 1rem 0;
     }
-    .question-card {
-        background-color: #f0f2f6;
-        padding: 1rem;
-        border-radius: 10px;
-        margin: 1rem 0;
-    }
-    .response-card {
-        background-color: #e8f4f8;
-        padding: 1rem;
-        border-radius: 10px;
-        margin: 1rem 0;
-        border-left: 5px solid #1f77b4;
-    }
-    .feedback-card {
-        background-color: #fff3cd;
-        padding: 1rem;
-        border-radius: 10px;
-        margin: 1rem 0;
-        border-left: 5px solid #ffc107;
-    }
-    .metric-card {
-        background-color: white;
-        padding: 1rem;
-        border-radius: 10px;
-        box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    
+    .subtitle {
+        font-size: 1.2rem;
+        color: #6c757d;
         text-align: center;
+        margin-bottom: 3rem;
+        font-weight: 400;
+    }
+    
+    .professional-card {
+        background: linear-gradient(135deg, #ffffff 0%, #f8f9fa 100%);
+        border: 1px solid #e9ecef;
+        border-radius: 16px;
+        padding: 2rem;
+        margin: 1.5rem 0;
+        box-shadow: 0 8px 32px rgba(0,0,0,0.1);
+        transition: all 0.3s ease;
+    }
+    
+    .professional-card:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 12px 40px rgba(0,0,0,0.15);
+    }
+    
+    .question-card {
+        background: linear-gradient(135deg, #e3f2fd 0%, #bbdefb 100%);
+        border-left: 6px solid #2196f3;
+        padding: 1.5rem;
+        border-radius: 12px;
+        margin: 1rem 0;
+        box-shadow: 0 4px 12px rgba(33,150,243,0.1);
+    }
+    
+    .response-card {
+        background: linear-gradient(135deg, #f3e5f5 0%, #e1bee7 100%);
+        border-left: 6px solid #9c27b0;
+        padding: 1.5rem;
+        border-radius: 12px;
+        margin: 1rem 0;
+        box-shadow: 0 4px 12px rgba(156,39,176,0.1);
+    }
+    
+    .feedback-card {
+        background: linear-gradient(135deg, #fff3e0 0%, #ffe0b2 100%);
+        border-left: 6px solid #ff9800;
+        padding: 1.5rem;
+        border-radius: 12px;
+        margin: 1rem 0;
+        box-shadow: 0 4px 12px rgba(255,152,0,0.1);
+    }
+    
+    .metric-card {
+        background: white;
+        padding: 1.5rem;
+        border-radius: 12px;
+        box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        text-align: center;
+        border: 1px solid #e9ecef;
+        transition: all 0.3s ease;
+    }
+    
+    .metric-card:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 8px 24px rgba(0,0,0,0.15);
+    }
+    
+    .stButton>button {
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        color: white;
+        border: none;
+        border-radius: 8px;
+        padding: 0.75rem 1.5rem;
+        font-weight: 500;
+        transition: all 0.3s ease;
+        box-shadow: 0 4px 12px rgba(102,126,234,0.3);
+    }
+    
+    .stButton>button:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 6px 20px rgba(102,126,234,0.4);
+    }
+    
+    .stTextInput>div>div>input, .stTextArea>div>div>textarea {
+        border: 2px solid #e9ecef;
+        border-radius: 8px;
+        padding: 0.75rem;
+        transition: all 0.3s ease;
+    }
+    
+    .stTextInput>div>div>input:focus, .stTextArea>div>div>textarea:focus {
+        border-color: #667eea;
+        box-shadow: 0 0 0 3px rgba(102,126,234,0.1);
+    }
+    
+    .stSelectbox>div>div {
+        border: 2px solid #e9ecef;
+        border-radius: 8px;
+        transition: all 0.3s ease;
+    }
+    
+    .stSelectbox>div>div:focus-within {
+        border-color: #667eea;
+        box-shadow: 0 0 0 3px rgba(102,126,234,0.1);
+    }
+    
+    .sidebar-content {
+        background: linear-gradient(180deg, #f8f9fa 0%, #e9ecef 100%);
+        padding: 1rem;
+        border-radius: 12px;
+        margin-bottom: 1rem;
+    }
+    
+    .tab-content {
+        background: white;
+        border-radius: 12px;
+        padding: 2rem;
+        box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+        margin-top: 1rem;
+    }
+    
+    .footer {
+        text-align: center;
+        padding: 2rem 0;
+        color: #6c757d;
+        border-top: 1px solid #e9ecef;
+        margin-top: 3rem;
+    }
+    
+    .stTabs [data-baseweb="tab-list"] {
+        gap: 8px;
+    }
+    
+    .stTabs [data-baseweb="tab"] {
+        background-color: #f8f9fa;
+        border-radius: 8px 8px 0 0;
+        border: 1px solid #e9ecef;
+        padding: 0.75rem 1.5rem;
+        transition: all 0.3s ease;
+    }
+    
+    .stTabs [data-baseweb="tab"]:hover {
+        background-color: #e9ecef;
+    }
+    
+    .stTabs [data-baseweb="tab"][aria-selected="true"] {
+        background-color: white;
+        border-bottom: 3px solid #667eea;
+        color: #667eea;
+        font-weight: 600;
+    }
+    
+    .stMetric {
+        background: white;
+        padding: 1rem;
+        border-radius: 8px;
+        box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    }
+    
+    .success-message {
+        background: linear-gradient(135deg, #d4edda 0%, #c3e6cb 100%);
+        color: #155724;
+        padding: 1rem;
+        border-radius: 8px;
+        border: 1px solid #c3e6cb;
+        margin: 1rem 0;
+    }
+    
+    .error-message {
+        background: linear-gradient(135deg, #f8d7da 0%, #f5c6cb 100%);
+        color: #721c24;
+        padding: 1rem;
+        border-radius: 8px;
+        border: 1px solid #f5c6cb;
+        margin: 1rem 0;
+    }
+    
+    .info-message {
+        background: linear-gradient(135deg, #d1ecf1 0%, #bee5eb 100%);
+        color: #0c5460;
+        padding: 1rem;
+        border-radius: 8px;
+        border: 1px solid #bee5eb;
+        margin: 1rem 0;
+    }
+    
+    .warning-message {
+        background: linear-gradient(135deg, #fff3cd 0%, #ffeaa7 100%);
+        color: #856404;
+        padding: 1rem;
+        border-radius: 8px;
+        border: 1px solid #ffeaa7;
+        margin: 1rem 0;
     }
 </style>
 """, unsafe_allow_html=True)
@@ -108,7 +284,7 @@ def load_conversation(file):
 # Main interface
 def main():
     st.markdown('<h1 class="main-header">🎯 RAG Interview Coach</h1>', unsafe_allow_html=True)
-    st.markdown("### Your AI-Powered Interview Preparation Assistant")
+    st.markdown('<p class="subtitle">Your AI-Powered Interview Preparation Assistant</p>', unsafe_allow_html=True)
 
     # Sidebar for user profile and settings
     with st.sidebar:
@@ -173,7 +349,8 @@ def main():
 
     # Tab 1: Practice Interview
     with tab1:
-        st.header("Practice Interview Session")
+        st.markdown('<div class="tab-content">', unsafe_allow_html=True)
+        st.header("💬 Practice Interview Session")
 
         # Question input
         question = st.text_area(
@@ -266,9 +443,11 @@ def main():
             selected_question = random.choice(random_questions)
             st.session_state.current_question = selected_question
             st.text_area("Random Question:", value=selected_question, height=80, disabled=True)
+        st.markdown('</div>', unsafe_allow_html=True)
 
     # Tab 2: Response Analysis
     with tab2:
+        st.markdown('<div class="tab-content">', unsafe_allow_html=True)
         st.header("Response Analysis & Feedback")
 
         if st.session_state.conversation_history:
@@ -287,9 +466,11 @@ def main():
                     st.markdown('</div>', unsafe_allow_html=True)
         else:
             st.info("No conversation history yet. Start practicing to see your progress!")
+        st.markdown('</div>', unsafe_allow_html=True)
 
     # Tab 3: Question Bank
     with tab3:
+        st.markdown('<div class="tab-content">', unsafe_allow_html=True)
         st.header("Interview Question Bank")
 
         question_categories = {
@@ -327,9 +508,11 @@ def main():
                 if st.button(f"Q{i}: {q}", key=f"q_{category}_{i}"):
                     st.session_state.current_question = q
                     st.success(f"Selected: {q}")
+        st.markdown('</div>', unsafe_allow_html=True)
 
     # Tab 4: Resume Analysis
     with tab4:
+        st.markdown('<div class="tab-content">', unsafe_allow_html=True)
         st.header("📄 Resume Analysis & Optimization")
 
         st.markdown("""
@@ -487,9 +670,11 @@ def main():
             - Is well-formatted and easy to read
             - Tailored to the job you're applying for
             """)
+        st.markdown('</div>', unsafe_allow_html=True)
 
     # Tab 5: Resources
     with tab5:
+        st.markdown('<div class="tab-content">', unsafe_allow_html=True)
         st.header("Interview Resources & Tips")
 
         col1, col2 = st.columns(2)
@@ -527,6 +712,13 @@ def main():
             - [Glassdoor](https://glassdoor.com) - Company reviews
             - [LinkedIn](https://linkedin.com) - Professional networking
             """)
-
+        st.markdown('</div>', unsafe_allow_html=True)
+    # Footer
+    st.markdown("""
+    <div class="footer">
+        <p>Built with ❤️ using Streamlit and LangChain | © 2024 RAG Interview Coach</p>
+        <p>Empowering your career journey with AI-driven interview preparation</p>
+    </div>
+    """, unsafe_allow_html=True)
 if __name__ == "__main__":
     main()
